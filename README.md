@@ -3,9 +3,7 @@
 <div align="center">
   <h3>
     ✨
-    <a href="https://github.com/Nicolly73">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=460&height=42&lines=Hi%2C+I'm+D%C3%A9bora+Nicolly!;HighRes+Project+%E2%80%A2+LAPPS%2FIMD;Computer+Engineering+at+UFRN;Seismic+Deconvolution+%26+Imaging" alt="Typing SVG" align="middle" />
-    </a>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=460&height=42&lines=Hi%2C+I'm+D%C3%A9bora+Nicolly!;HighRes+Project+%E2%80%A2+LAPPS%2FIMD;Computer+Engineering+at+UFRN;Seismic+Deconvolution+%26+Imaging" alt="Typing SVG" align="middle" />
     ✨
   </h3>
 </div>
