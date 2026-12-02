@@ -1,9 +1,13 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6D28D9&height=120&section=header"/>
 
 <div align="center">
-  <a href="https://github.com/Nicolly73">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+D%C3%A9bora+Nicolly!;Computer+Engineering+at+UFRN;Undergraduate+Researcher+%40+LAPPS%2FIMD;HighRes+Project+%E2%80%A2+Seismic+Deconvolution" alt="Typing SVG" />
-  </a>
+  <h3>
+    ✨
+    <a href="https://github.com/Nicolly73">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=460&height=42&lines=Hi%2C+I'm+D%C3%A9bora+Nicolly!;HighRes+Project+%E2%80%A2+LAPPS%2FIMD;Computer+Engineering+at+UFRN;Seismic+Deconvolution+%26+Imaging" alt="Typing SVG" align="middle" />
+    </a>
+    ✨
+  </h3>
 </div>
 
 ## <img src="https://img.shields.io/badge/About_Me-6D28D9?style=for-the-badge&logo=about.me&logoColor=white" alt="About Me"/>
