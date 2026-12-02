@@ -121,11 +121,9 @@ Hello! I'm <b>Débora Nicolly Araújo da Silva</b>, a Computer Engineering under
 
 <div align="left">
   <a href="mailto:debora.silva.highres@imd.ufrn.br" target="_blank"><img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/Nicolly73" target="_blank"><img src="https://img.shields.io/badge/GitHub-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <!-- Descomente e substitua pelos seus links reais quando quiser:
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="http://lattes.cnpq.br/SEU-LATTES" target="_blank"><img src="https://img.shields.io/badge/Lattes-6D28D9?style=for-the-badge&logo=academia&logoColor=white" alt="Lattes"/></a>
-  -->
+  <a href="https://github.com/DeboraNicolly" target="_blank"><img src="https://img.shields.io/badge/GitHub-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/débora-araújo-b80972264/" target="_blank"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="http://lattes.cnpq.br/curriculo/9025974972664299" target="_blank"><img src="https://img.shields.io/badge/Lattes-6D28D9?style=for-the-badge&logo=academia&logoColor=white" alt="Lattes"/></a>
 </div>
 
 </details>
